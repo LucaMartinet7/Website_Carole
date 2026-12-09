@@ -559,7 +559,6 @@ export const ui = {
     title: 'Votre première séance est *une invitation*',
     description:
       'Chaque chemin vers le bien-être commence par un premier pas. Contactez-moi pour échanger sur vos besoins ou réserver directement votre séance.',
-    ctaEmail: 'Réserver par email',
     ctaCall: 'Appeler Carole',
     ctaContact: 'Contacter par e-mail',
     instagram: 'Suivez-moi sur Instagram @carolemartinet_reiki',

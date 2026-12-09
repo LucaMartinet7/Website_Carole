@@ -587,7 +587,6 @@ export const ui = {
     title: 'Your first session is *an invitation*',
     description:
       'Every path to wellbeing begins with a first step. Contact me to talk about your needs or book your session directly.',
-    ctaEmail: 'Book by email',
     ctaCall: 'Call Carole',
     ctaContact: 'Contact by email',
     instagram: 'Follow me on Instagram @carolemartinet_reiki',
