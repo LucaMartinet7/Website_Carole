@@ -363,7 +363,6 @@ export const legalPage = {
       heading: 'Cookies et services tiers',
       paragraphs: [
         'Le site n’utilise aucun cookie publicitaire ni outil de suivi (pas de mesure d’audience, pas de traceur).',
-        'Le formulaire de contact fonctionne grâce au service FormSubmit (formsubmit.co), qui achemine votre message jusqu’à notre boîte email. Les données saisies transitent par ce prestataire, en qualité de sous-traitant, uniquement pour permettre l’envoi du message, et ne sont pas utilisées à d’autres fins.',
         'Les polices d’écriture sont chargées depuis les serveurs de Google Fonts (Google Ireland Limited), ce qui peut transmettre votre adresse IP à Google lors de l’affichage des pages. Aucun profil n’est établi à des fins publicitaires par le site.',
       ],
     },
@@ -562,27 +561,8 @@ export const ui = {
       'Chaque chemin vers le bien-être commence par un premier pas. Contactez-moi pour échanger sur vos besoins ou réserver directement votre séance.',
     ctaEmail: 'Réserver par email',
     ctaCall: 'Appeler Carole',
+    ctaContact: 'Contacter par e-mail',
     instagram: 'Suivez-moi sur Instagram @carolemartinet_reiki',
-    formLabel: 'Ou écrivez-moi un message',
-    formIntro:
-      'Une question, une envie d’en savoir plus ? Laissez-moi un mot, je vous réponds personnellement.',
-  },
-  contactForm: {
-    name: 'Votre nom',
-    namePlaceholder: 'Prénom et nom',
-    email: 'Votre email',
-    emailPlaceholder: 'vous@exemple.com',
-    message: 'Votre message',
-    messagePlaceholder: 'Dites-moi en quelques mots ce qui vous amène…',
-    consentBefore:
-      'J’accepte que les informations transmises via ce formulaire soient utilisées pour répondre à ma demande. Elles ne sont ni cédées ni revendues. Voir la ',
-    consentLink: 'politique de confidentialité',
-    submit: 'Envoyer le message',
-    sending: 'Envoi en cours…',
-    successTitle: 'Merci, votre message est bien parti.',
-    successBody: 'Je vous réponds dès que possible. À très vite !',
-    errorBefore: 'Une erreur est survenue. Réessayez, ou écrivez-moi directement à ',
-    subject: 'Nouveau message depuis carolemartinet.com',
   },
   footer: {
     copyright:

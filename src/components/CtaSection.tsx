@@ -1,5 +1,4 @@
 import { useContent } from '../i18n/useContent'
-import { ContactForm } from './ContactForm'
 import { Divider } from './Divider'
 import { Reveal } from './Reveal'
 import { SectionHeading } from './SectionHeading'
@@ -52,13 +51,12 @@ export function CtaSection() {
 
         <Reveal delayMs={200}>
           <Divider className="mt-16" />
-          <p className="mt-14 mb-2 text-[0.68rem] font-medium uppercase tracking-[0.22em] text-[var(--gold)]">
-            {ui.cta.formLabel}
-          </p>
-          <p className="mb-9 text-[0.85rem] font-normal leading-[1.7] text-[var(--muted)]">
-            {ui.cta.formIntro}
-          </p>
-          <ContactForm />
+          <a
+            className="mt-14 inline-flex items-center justify-center bg-[var(--gold)] px-10 py-4 text-[0.72rem] font-medium uppercase tracking-[0.2em] text-[var(--night)] transition-transform hover:-translate-y-0.5 hover:bg-[var(--gold2)] hover:shadow-[0_8px_40px_rgba(201,169,110,0.3)]"
+            href={`mailto:${contact.email}`}
+          >
+            {ui.cta.ctaContact}
+          </a>
         </Reveal>
       </div>
     </section>

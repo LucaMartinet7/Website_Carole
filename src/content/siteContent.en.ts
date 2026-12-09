@@ -484,7 +484,6 @@ export const legalPage = {
       heading: 'Cookies and third-party services',
       paragraphs: [
         'The site uses no advertising cookies or tracking tools (no audience measurement, no tracker).',
-        'The contact form works through the FormSubmit service (formsubmit.co), which delivers your message to our inbox. The data entered passes through this provider, acting as a processor, solely to enable the message to be sent, and is not used for any other purpose.',
         'Fonts are loaded from Google Fonts servers (Google Ireland Limited), which may transmit your IP address to Google when pages are displayed. No profile is built for advertising purposes by the site.',
       ],
     },
@@ -590,26 +589,8 @@ export const ui = {
       'Every path to wellbeing begins with a first step. Contact me to talk about your needs or book your session directly.',
     ctaEmail: 'Book by email',
     ctaCall: 'Call Carole',
+    ctaContact: 'Contact by email',
     instagram: 'Follow me on Instagram @carolemartinet_reiki',
-    formLabel: 'Or write me a message',
-    formIntro: 'A question, a wish to know more? Leave me a note, I answer personally.',
-  },
-  contactForm: {
-    name: 'Your name',
-    namePlaceholder: 'First and last name',
-    email: 'Your email',
-    emailPlaceholder: 'you@example.com',
-    message: 'Your message',
-    messagePlaceholder: 'Tell me in a few words what brings you here…',
-    consentBefore:
-      'I agree that the information sent through this form may be used to respond to my request. It is neither shared nor sold. See the ',
-    consentLink: 'privacy policy',
-    submit: 'Send message',
-    sending: 'Sending…',
-    successTitle: 'Thank you, your message is on its way.',
-    successBody: 'I will reply as soon as possible. See you soon!',
-    errorBefore: 'Something went wrong. Please try again, or write to me directly at ',
-    subject: 'New message from carolemartinet.com',
   },
   footer: {
     copyright:
